@@ -1,0 +1,18 @@
+{
+  "seed": 1111,
+  "task": "comagc",
+  "train_path": "datasets/comagc/train_full.jsonl",
+  "test_path": "datasets/comagc/test_sim.jsonl",
+  "output_path": "results/comagc/k0-n1-mistral-tcma-xgboost-1111",
+  "kg_path": "",
+  "node_mapping": "",
+  "model_name": "google/flan-t5-small",
+  "template_id": "tcma",
+  "max_new_tokens": 6,
+  "text_label": "'non-causal,causal'",
+  "k_sample": 0,
+  "n_subgraph": 1,
+  "subgraph_mode": "topk",
+  "is_shuffle": true,
+  "save_result": true
+}
